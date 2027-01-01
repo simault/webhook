@@ -10,7 +10,7 @@ A Kubernetes and OpenShift admission webhook. It adds the [Simault proxy](https:
 docker run --rm ghcr.io/simault/webhook:1.1.0 --help
 ```
 
-By default it adds `ghcr.io/simault/proxy` with its own version. `--proxy-image` sets another. Version `1.0.1` needs `--proxy-image=ghcr.io/simault/proxy:1.0.1`.
+By default it adds `ghcr.io/simault/proxy` with its own version. `--proxy-image` sets another.
 
 It needs a Simault server. Start one with the [quickstart](https://github.com/simault/releases#readme).
 
@@ -31,6 +31,18 @@ Each [release](https://github.com/simault/webhook/releases) has the same image a
 ```bash
 skopeo copy --all oci-archive:simault-webhook-1.1.0-image.oci.tar docker://registry.example.com/simault/webhook:1.1.0
 ```
+
+## About Simault
+
+Simault gives every AI agent its own identity, adds credentials on the way so the agent never holds them, asks a person to approve risky actions, and ends an agent's access when you say so. It runs on your own servers, next to the identity provider you already have.
+
+| | |
+| :--- | :--- |
+| **Get it** | [Latest release](https://github.com/simault/releases/releases/latest) · [Quickstart](https://github.com/simault/releases#quickstart) · [Demos](https://github.com/simault/demos) · [Website](https://www.simault.com) |
+| **Needs** | MongoDB 9.0. Without containers, also Java 25.0.4 or later |
+| **Licence** | Simault Core is source-available under the Business Source License 1.1 (`BUSL-1.1`). The client SDKs are `MIT` |
+| **Security** | No independent security review yet. Known gaps and how to report a problem: [security policy](https://github.com/simault/releases/blob/main/SECURITY.MD) |
+| **Contact** | [hello@simault.com](mailto:hello@simault.com) |
 
 ## About this repository
 
