@@ -14,7 +14,7 @@ permissions: {}
 jobs:
   image:
     permissions:
-      contents: read
+      contents: write # to name the new version in the README
       packages: write
       id-token: write
     uses: simault/releases/.github/workflows/publish-image.yml@main
