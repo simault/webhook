@@ -1,0 +1,22 @@
+# A release of this repository holds the image as a file. This publishes it as ghcr.io/simault/webhook.
+name: Publish
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to publish, such as 1.0.1
+        required: true
+
+permissions: {}
+
+jobs:
+  image:
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    uses: simault/releases/.github/workflows/publish-image.yml@main
+    with:
+      version: ${{ inputs.version || '' }}
